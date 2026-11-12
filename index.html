@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nome da Igreja</title>
+<title>Igreja Cristã Ministério Gerar</title>
 <link rel="icon" href="assets/arvore.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +14,7 @@
 <header class="hero">
   <div class="wrap">
     <div class="bar">
-      <div class="brand"><span class="tree" role="img" aria-label="Logo da igreja"></span><span data-church>Nome da Igreja</span></div>
+      <div class="brand"><span class="tree" role="img" aria-label="Logo da igreja"></span><span data-church>Igreja Cristã Ministério Gerar</span></div>
       <nav aria-label="Principal"><a href="#cultos">Cultos</a><a href="#agenda">Agenda</a><a href="#inscricoes">Inscrições</a><a href="#contato">Contato</a></nav>
     </div>
     <div class="hero-grid">
@@ -64,8 +64,14 @@
           <form id="insc">
             <label>Nome completo<input name="nome" required autocomplete="name"></label>
             <label>Telefone com WhatsApp<input name="telefone" type="tel" required autocomplete="tel"></label>
+            <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
             <label>Evento<select name="evento" id="evsel"></select></label>
+            <p class="resumo" id="resumo" role="status" aria-live="polite"></p>
             <label>Observações<textarea name="obs"></textarea></label>
+            <input class="trap" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <p class="privacidade">Usamos seu nome e telefone apenas para confirmar sua inscrição. Os dados ficam numa planilha acessada somente pela organização da igreja.</p>
+            <div class="regras" id="regras"></div>
+            <label class="aceite"><input type="checkbox" name="aceite" required> Li e concordo com as regras de pagamento.</label>
             <button class="btn btn-main" type="submit">Enviar inscrição</button>
           </form>
           <p class="status" id="inscmsg" role="status" aria-live="polite"></p>
@@ -97,7 +103,7 @@
   </section>
 </main>
 
-<footer><div class="wrap"><p><strong data-church>Nome da Igreja</strong></p><p id="end2"></p></div></footer>
+<footer><div class="wrap"><p><strong data-church>Igreja Cristã Ministério Gerar</strong></p><p id="end2"></p></div></footer>
 
 <script src="js/config.js"></script>
 <script src="js/app.js"></script>
