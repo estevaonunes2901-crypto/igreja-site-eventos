@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nome da Igreja</title>
+<link rel="icon" href="assets/arvore.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="bar">
+      <div class="brand"><span class="tree" role="img" aria-label="Logo da igreja"></span><span data-church>Nome da Igreja</span></div>
+      <nav aria-label="Principal"><a href="#cultos">Cultos</a><a href="#agenda">Agenda</a><a href="#inscricoes">Inscrições</a><a href="#contato">Contato</a></nav>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1>Venha como você está. Aqui tem lugar para você.</h1>
+        <p class="lead">Cultos aos domingos e às terças, agenda de eventos e inscrições para retiros.</p>
+        <div class="actions"><a class="btn btn-main" href="#inscricoes">Fazer inscrição</a><a class="btn btn-line" href="#cultos">Ver horários</a></div>
+      </div>
+      <div class="tree" role="img" aria-label="Árvore, símbolo da igreja"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="sec" id="cultos">
+    <div class="wrap two">
+      <div>
+        <h2>Nossos cultos</h2>
+        <dl>
+          <div><dt>Domingo</dt><dd>18h</dd></div>
+          <div><dt>Terça</dt><dd>19h30</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h2>Onde estamos</h2>
+        <p id="end"></p>
+        <a class="btn btn-line" id="mapa" href="#" target="_blank" rel="noopener">Abrir no mapa</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="agenda">
+    <div class="wrap">
+      <h2>Agenda de eventos</h2>
+      <ul class="events" id="eventos"></ul>
+      <p class="empty" id="vazio" hidden>Ainda não há eventos marcados. Volte em breve.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="inscricoes">
+    <div class="wrap">
+      <h2>Inscrições e pagamentos</h2>
+      <p>Preencha o cadastro, pague pelo PIX e envie o comprovante para confirmar sua vaga.</p>
+      <div class="two">
+        <div class="panel">
+          <h3>Cadastro</h3>
+          <form id="insc">
+            <label>Nome completo<input name="nome" required autocomplete="name"></label>
+            <label>Telefone com WhatsApp<input name="telefone" type="tel" required autocomplete="tel"></label>
+            <label>Evento<select name="evento" id="evsel"></select></label>
+            <label>Observações<textarea name="obs"></textarea></label>
+            <button class="btn btn-main" type="submit">Enviar inscrição</button>
+          </form>
+          <p class="status" id="inscmsg" role="status" aria-live="polite"></p>
+        </div>
+        <div class="panel">
+          <h3>Pagamento por PIX</h3>
+          <code class="pixkey" id="pixkey"></code>
+          <div class="pay">
+            <button class="btn btn-line" id="copiar" type="button">Copiar chave PIX</button>
+            <a class="btn btn-line" id="comprovante" href="#" target="_blank" rel="noopener">Enviar comprovante</a>
+          </div>
+          <p class="status" id="pixmsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="contato">
+    <div class="wrap">
+      <h2>Fale conosco</h2>
+      <p>Mande uma mensagem ou um pedido de oração. Ele chega até nós pelo WhatsApp.</p>
+      <form id="form" style="max-width:560px">
+        <label>Seu nome<input name="nome" required autocomplete="name"></label>
+        <label>Assunto<select name="tipo"><option>Pedido de oração</option><option>Contato</option></select></label>
+        <label>Mensagem<textarea name="msg" required></textarea></label>
+        <button class="btn btn-main" type="submit">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><p><strong data-church>Nome da Igreja</strong></p><p id="end2"></p></div></footer>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
