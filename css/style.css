@@ -1,4 +1,4 @@
-:root{--tree:url("../assets/arvore.png");--bg:#000;--bg2:#0A0E0B;--surface:#101712;--ink:#EEF3EF;--muted:#9AA89E;--green:#52CC83;--green-ink:#04130A;--line:#223027;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--tree:url("../assets/arvore.png");--bg:#000;--bg2:#0A0E0B;--surface:#101712;--ink:#EEF3EF;--muted:#24c351;--green:#e7e7e7;--green-ink:#04130A;--line:#223027;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth;background:var(--bg)}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
